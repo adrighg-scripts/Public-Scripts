@@ -1,65 +1,137 @@
+# ⚡ Adrighg Public Scripts
 
-  <h1>🔴 Script Loader</h1> 
+Protected (obfuscated) Roblox scripts & hubs ready for executors.
 
-```bash
+## 🚀 Premium Script Loader (Recommended)
+Auto-detects your current game, features search & category tabs, animated UI, toast notifications, and one-click execution/copying.
+
+```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Scriptloader.lua"))()
 ```
 
-  <h1>Copy Loadstrings:</h1>
+---
 
-  ## Coordinate
+## ⭐ Featured Game Scripts
 
+| Game / Script | Notes | Direct Loadstring |
+|---|---|---|
+| **Snipe For Animals** | Autonomous Smart AI, Free Mouse, Ultra-AFK White Screen & Auto Farm | `loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Snipe%20For%20Animals.lua"))()` |
+| **Beginner PC & Deagle Duels** | OP Combat, Aimbot, ESP & Auto-Play for Beginner PC + Deagle Duels | `loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Beginner%20PC%20-%20Deagle%20Duels.lua"))()` |
+| **FREE FOR ALL** | OP Aimbot, ESP, Slide/BHop Movement & Combat Hub for FREE FOR ALL | `loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/FREE%20FOR%20ALL.lua"))()` |
+| **Rush** | Dedicated Rush OP Hub with Auto Features, Movement & Combat Mods | `loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Rush.lua"))()` |
+| **Sniper Arcade** | OP Aimbot, Trigger/Auto-Snipe & ESP for [Arcade] Sniper Game | `loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Sniper%20Arcade.lua"))()` |
+| **Case Simulator** | OP Auto Case, Upgrade & Gambling Simulator Hub | `loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Case%20Simulator.lua"))()` |
+| **Flying Roadster Hub** | Universal Flying Tesla Roadster Vehicle & Flight Hub [RightShift] | `loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Flying%20Roadster%20Hub.lua"))()` |
 
+---
 
-```bash
-loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Coordinate.lua"))()
+## 📦 Copyable Loadstrings
+
+### Snipe For Animals
+Autonomous Smart AI, Free Mouse, Ultra-AFK White Screen & Auto Farm
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Snipe%20For%20Animals.lua"))()
 ```
 
-  ## Delete Parts
+### Beginner PC & Deagle Duels
+OP Combat, Aimbot, ESP & Auto-Play for Beginner PC + Deagle Duels
 
-
-
-```bash
-loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Delete%20Parts.lua"))()
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Beginner%20PC%20-%20Deagle%20Duels.lua"))()
 ```
 
-  ## Game Id Teller
+### FREE FOR ALL
+OP Aimbot, ESP, Slide/BHop Movement & Combat Hub for FREE FOR ALL
 
-
-
-```bash
-loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Game%20Id%20Teller.lua"))()
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/FREE%20FOR%20ALL.lua"))()
 ```
 
-## Knockout (Patched)
+### Rush
+Dedicated Rush OP Hub with Auto Features, Movement & Combat Mods
 
-
-
-```bash
-loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Knockout.lua"))()
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Rush.lua"))()
 ```
 
+### Sniper Arcade
+OP Aimbot, Trigger/Auto-Snipe & ESP for [Arcade] Sniper Game
 
-## Murder Duells
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Sniper%20Arcade.lua"))()
+```
 
+### Case Simulator
+OP Auto Case, Upgrade & Gambling Simulator Hub
 
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Case%20Simulator.lua"))()
+```
 
-```bash
+### Flying Roadster Hub
+Universal Flying Tesla Roadster Vehicle & Flight Hub [RightShift]
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Flying%20Roadster%20Hub.lua"))()
+```
+
+---
+
+## 📁 All Other Scripts
+
+### Pet Simulator 99 (Zab Hub)
+*Games* — Zab Hub PS99 Script
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/zabhub.xyz/Exec"))()
+```
+
+### Murder Duels
+*Games* — Obfuscated Murder Duels Script
+
+```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Murder%20Duells.lua"))()
 ```
 
-## Slap Battles
+### Knockout (Patched)
+*Games* — Knockout Auto Win Script
 
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Knockout.lua"))()
+```
 
+### Slap Battles
+*Games* — Slap Battles Helper Script
 
-```bash
+```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Slap%20Battles.lua"))()
 ```
 
-## Teleport Manager
+### Teleport Manager
+*Universal* — Teleport to players & coordinates utility
 
-
-
-```bash
+```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Teleport%20%20Manager.lua"))()
+```
+
+### Coordinate Tool
+*Universal* — Display & copy current coordinates
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Coordinate.lua"))()
+```
+
+### Delete Parts
+*Universal* — Click to delete & restore parts
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Delete%20Parts.lua"))()
+```
+
+### Game ID Teller
+*Universal* — Display current Game & Place IDs
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/adrighg-scripts/Public-Scripts/refs/heads/main/Game%20Id%20Teller.lua"))()
 ```
